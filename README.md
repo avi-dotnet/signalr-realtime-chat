@@ -2,7 +2,7 @@
 
 A real-time chat application built with **ASP.NET Core 8 and SignalR** — chat rooms, live presence tracking, typing indicators and instant message delivery over WebSockets.
 
-Built by [Abhishek Rana (Avi)](https://github.com/abhipiu), Senior .NET Full-Stack Developer, demonstrating the real-time patterns I use in production systems.
+Built by [Abhishek Rana (Avi)](https://github.com/avi-dotnet), Senior .NET Full-Stack Developer, demonstrating the real-time patterns I use in production systems.
 
 ## Features
 
@@ -37,7 +37,7 @@ flowchart LR
 ### Run
 
 ```bash
-git clone https://github.com/abhipiu/signalr-realtime-chat.git
+git clone https://github.com/avi-dotnet/signalr-realtime-chat.git
 cd signalr-realtime-chat
 dotnet run --project src/RealtimeChat
 ```

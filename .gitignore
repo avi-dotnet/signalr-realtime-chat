@@ -1,0 +1,26 @@
+## .NET build output
+bin/
+obj/
+out/
+[Bb]in/
+[Oo]bj/
+
+## Visual Studio / IDE
+.vs/
+*.user
+*.suo
+.idea/
+*.swp
+
+## Test / coverage
+TestResults/
+coverage/
+*.trx
+
+## Secrets & local config
+appsettings.*.local.json
+.env
+
+## OS files
+.DS_Store
+Thumbs.db
